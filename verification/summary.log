@@ -1,0 +1,11 @@
+OK initial_workspace: exit=0, expected=pass
+OK initial_full: exit=1, expected=fail
+OK reference_solution: exit=0, expected=pass
+OK alternative: exit=0, expected=pass
+OK negative_broken_order_query: exit=1, expected=fail
+OK negative_duplicate_success: exit=1, expected=fail
+OK negative_empty_records: exit=1, expected=fail
+OK negative_hardcoded_code: exit=1, expected=fail
+OK negative_lost_records_after_restart: exit=1, expected=fail
+OK negative_skip_pickup_check: exit=1, expected=fail
+OK upgrade from initial workspace

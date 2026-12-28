@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<package>/04_verifier/verify.py", line 403, in main
+    features(e)
+    ~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 225, in features
+    assert len({c1, c2, c3}) == 3
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+PASS existing order and pickup APIs
+FAILED

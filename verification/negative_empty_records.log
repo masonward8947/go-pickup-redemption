@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<package>/04_verifier/verify.py", line 403, in main
+    features(e)
+    ~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 288, in features
+    fields(p1, {"total": 2, "items": [r1, r2]})
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<package>/04_verifier/verify.py", line 162, in fields
+    assert k in actual and actual[k] == v, f"field {k}: expected {v!r}, got {actual}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: field total: expected 2, got {'items': [], 'page': 1, 'page_size': 20, 'total': 0}
+PASS existing order and pickup APIs
+PASS code generation
+PASS invalid redemptions leave state unchanged
+PASS concurrent redemption
+PASS duplicate and mismatched redemptions
+FAILED

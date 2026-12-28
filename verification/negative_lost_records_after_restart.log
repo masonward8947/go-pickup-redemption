@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<package>/04_verifier/verify.py", line 403, in main
+    features(e)
+    ~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 311, in features
+    dependency(e)
+    ~~~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 356, in dependency
+    assert e.snapshot() == before, "dependency failure changed state"
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: dependency failure changed state
+PASS existing order and pickup APIs
+PASS code generation
+PASS invalid redemptions leave state unchanged
+PASS concurrent redemption
+PASS duplicate and mismatched redemptions
+PASS filtering and pagination
+FAILED

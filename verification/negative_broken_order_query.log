@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<package>/04_verifier/verify.py", line 400, in main
+    baseline(e)
+    ~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 175, in baseline
+    fields(e.order(o["id"]), o)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "<package>/04_verifier/verify.py", line 162, in fields
+    assert k in actual and actual[k] == v, f"field {k}: expected {v!r}, got {actual}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: field item: expected '种子商品甲', got {'id': 'oe0fecec3fb', 'pickup_point_id': 'Pdfa54c3c', 'item': '', 'quantity': 2, 'status': 'pending'}
+FAILED

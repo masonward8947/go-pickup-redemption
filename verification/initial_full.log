@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<package>/04_verifier/verify.py", line 403, in main
+    features(e)
+    ~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 202, in features
+    fields(e.records(p), {"items": [], "total": 0})
+           ~~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 147, in records
+    out = self.req("GET", path, 200)
+  File "<package>/04_verifier/verify.py", line 107, in req
+    assert st == status, f"{method} {path}: expected {status}, got {st}: {out}"
+           ^^^^^^^^^^^^
+AssertionError: GET /pickup-points/P0cdadc6f/redemptions: expected 200, got 404: 404 page not found
+
+PASS existing order and pickup APIs
+FAILED

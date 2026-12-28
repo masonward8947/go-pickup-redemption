@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<package>/04_verifier/verify.py", line 403, in main
+    features(e)
+    ~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 240, in features
+    e.err("POST", "/redemptions", 409, "pickup_point_mismatch", {"code": c1, "pickup_point_id": e.p2})
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<package>/04_verifier/verify.py", line 112, in err
+    out = self.req(method, path, status, body, raw)
+  File "<package>/04_verifier/verify.py", line 107, in req
+    assert st == status, f"{method} {path}: expected {status}, got {st}: {out}"
+           ^^^^^^^^^^^^
+AssertionError: POST /redemptions: expected 409, got 201: {'order_id': '0bab5b17a1dc8177de8e4c64', 'pickup_point_id': 'P9607fc64', 'code': 'E72D23F5B0D0A50D', 'redeemed_at': '2026-12-28T23:07:30Z'}
+PASS existing order and pickup APIs
+PASS code generation
+FAILED

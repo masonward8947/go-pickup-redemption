@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<package>/04_verifier/verify.py", line 403, in main
+    features(e)
+    ~~~~~~~~^^^
+  File "<package>/04_verifier/verify.py", line 253, in features
+    assert statuses == [201] + [409] * 11, results
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [(201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'}), (201, {'order_id': 'c46abc0b6153a3d682dd4192', 'pickup_point_id': 'Pa3db078a', 'code': 'BA6FEFF38BD046E4', 'redeemed_at': '2026-12-28T23:07:15Z'})]
+PASS existing order and pickup APIs
+PASS code generation
+PASS invalid redemptions leave state unchanged
+FAILED

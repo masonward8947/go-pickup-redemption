@@ -1,0 +1,9 @@
+PASS existing order and pickup APIs
+PASS code generation
+PASS invalid redemptions leave state unchanged
+PASS concurrent redemption
+PASS duplicate and mismatched redemptions
+PASS filtering and pagination
+PASS pickup service dependency
+PASS persistence across restart
+ALL PASSED
