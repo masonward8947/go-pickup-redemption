@@ -1,0 +1,16 @@
+--- a/cmd/order/extra.go
++++ b/cmd/order/extra.go
+@@ -50,12 +50,7 @@
+ 		for _, c := range s.state.Codes {
+ 			used[c] = true
+ 		}
+-		for {
+-			code = strings.ToUpper(randomID(8))
+-			if !used[code] {
+-				break
+-			}
+-		}
++		code = "FIXEDCODE123"
+ 		next := common.Clone(s.state)
+ 		if next.Codes == nil {
+ 			next.Codes = map[string]string{}

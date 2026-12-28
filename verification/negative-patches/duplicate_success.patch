@@ -1,0 +1,17 @@
+--- a/cmd/order/extra.go
++++ b/cmd/order/extra.go
+@@ -102,8 +102,12 @@
+ 		return
+ 	}
+ 	if o.Status == "redeemed" {
+-		common.Fail(w, 409, "already_redeemed")
+-		return
++		for _, rec := range s.state.Redemptions {
++			if rec.OrderID == orderID {
++				common.Write(w, 201, rec)
++				return
++			}
++		}
+ 	}
+ 	if o.Status != "arrived" {
+ 		common.Fail(w, 409, "order_not_arrived")

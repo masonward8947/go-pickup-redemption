@@ -1,0 +1,10 @@
+--- a/cmd/order/main.go
++++ b/cmd/order/main.go
+@@ -81,6 +81,7 @@
+ 	if s.state.Orders == nil {
+ 		return nil, errors.New("invalid state: missing orders")
+ 	}
++	s.state.Redemptions = nil
+ 	return s, nil
+ }
+ 

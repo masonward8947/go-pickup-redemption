@@ -1,0 +1,10 @@
+--- a/cmd/order/main.go
++++ b/cmd/order/main.go
+@@ -162,6 +162,7 @@
+ 		common.Fail(w, 404, "order_not_found")
+ 		return
+ 	}
++	o.Item = ""
+ 	common.Write(w, 200, o)
+ }
+ 

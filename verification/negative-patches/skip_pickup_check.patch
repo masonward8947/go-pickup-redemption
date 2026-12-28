@@ -1,0 +1,11 @@
+--- a/cmd/order/extra.go
++++ b/cmd/order/extra.go
+@@ -97,7 +97,7 @@
+ 		return
+ 	}
+ 	o := s.state.Orders[orderID]
+-	if o.PickupPointID != in.PickupPointID {
++	if false && o.PickupPointID != in.PickupPointID {
+ 		common.Fail(w, 409, "pickup_point_mismatch")
+ 		return
+ 	}

@@ -1,0 +1,10 @@
+--- a/cmd/order/extra.go
++++ b/cmd/order/extra.go
+@@ -176,6 +176,7 @@
+ 		}
+ 	}
+ 	items := []Redemption{}
++	all = nil
+ 	// Compare before multiplying to avoid integer overflow for huge pages.
+ 	if page-1 <= len(all)/size {
+ 		start := (page - 1) * size
