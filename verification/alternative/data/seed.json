@@ -1,0 +1,11 @@
+{
+  "pickup_points": [
+    {"id": "P1", "name": "虚构阳光小区自提点", "leader": "虚构团长甲"},
+    {"id": "P2", "name": "虚构河畔小区自提点", "leader": "虚构团长乙"}
+  ],
+  "orders": [
+    {"id": "seed-pending", "pickup_point_id": "P1", "item": "苹果", "quantity": 2, "status": "pending"},
+    {"id": "seed-arrived", "pickup_point_id": "P1", "item": "牛奶", "quantity": 1, "status": "arrived"},
+    {"id": "seed-arrived-p2", "pickup_point_id": "P2", "item": "面包", "quantity": 3, "status": "arrived"}
+  ]
+}
